@@ -1,0 +1,59 @@
+/* Text actions share the same transparent outline, including action links. */
+:root :is(.venue-card .venue-directions, .wedding-itinerary .calendar-button,
+  .hero-actions a, .cover-open, .skip-cover, .story-voices button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65em;
+  min-height: 44px;
+  max-width: 100%;
+  padding: .65rem 1.1rem;
+  border: 1px solid color-mix(in srgb, currentColor 68%, transparent);
+  border-radius: 2rem;
+  background: transparent;
+  color: inherit;
+  font: 600 .88rem/1.3 var(--sans);
+  letter-spacing: .015em;
+  text-transform: none;
+  text-decoration: none;
+}
+:root .story-voices button[aria-pressed=true] {
+  border-color: currentColor;
+  box-shadow: inset 0 -3px currentColor;
+}
+:root .calendar-button span, .cover-open span { color: inherit; margin: 0; }
+:root :is(.gallery-icon, .hero-playback, .theme-switch, .rail-arrows button) {
+  border: 1px solid color-mix(in srgb, currentColor 65%, transparent);
+  background: transparent;
+  color: inherit;
+}
+:root :is(.slide-viewer .gallery-icon, .hero-playback, .album-cover > span, .skip-cover, .cover-open) {
+  /* A translucent scrim keeps controls readable over light photographs. */
+  color: #fff9ef;
+  background: rgb(33 22 16 / 55%);
+}
+:root .album-cover > span { border: 1px solid currentColor; border-radius: 2rem; }
+:root :is(button, .venue-directions, .hero-actions a):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+:root .album-grid button:focus-visible { outline-offset: -4px; }
+@media (prefers-reduced-motion: no-preference) {
+  :is(button, .venue-directions, .hero-actions a) {
+    transition: translate 180ms ease-out, scale 150ms ease-out, border-color 180ms ease-out, box-shadow 180ms ease-out;
+  }
+  .venue-directions span, .calendar-button span { transition: translate 200ms ease-out; }
+  @media (hover: hover) {
+    :root :is(button:enabled, .venue-directions, .hero-actions a):hover {
+      translate: 0 -2px;
+      border-color: currentColor;
+      box-shadow: 0 3px 8px rgb(39 26 18 / 16%);
+    }
+    :is(.venue-directions, .calendar-button):hover span { translate: 2px -2px; }
+  }
+  :root :is(button:enabled, .venue-directions, .hero-actions a):active { translate: 0; scale: .98; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root :is(button, .venue-directions, .hero-actions a) { transition: none; }
+  :root .calendar-button:hover { transform: none; }
+}

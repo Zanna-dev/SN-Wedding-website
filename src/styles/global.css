@@ -1,0 +1,11 @@
+@import './tokens.css';
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { min-width: 320px; margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.5 var(--sans); }
+button, a { font: inherit; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
+::selection { color: var(--paper); background: var(--sage); }
+#root { width: min(100%, 1600px); min-height: 100svh; margin-inline: auto; }
+main { overflow: clip; }

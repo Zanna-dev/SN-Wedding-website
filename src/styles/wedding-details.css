@@ -1,0 +1,92 @@
+.details-section.wedding-itinerary {
+  --itinerary-ink: #fff7ec;
+  --itinerary-line: #d89675;
+  --itinerary-accent: #ffdfbd;
+  color: var(--itinerary-ink);
+  background: linear-gradient(125deg, #a54929, #913c23);
+}
+
+[data-theme=dark] .details-section.wedding-itinerary {
+  --itinerary-ink: #fff1df;
+  --itinerary-line: #c28568;
+  --itinerary-accent: #ffd3aa;
+  background: linear-gradient(125deg, #81371f, #662b20);
+}
+
+.wedding-itinerary .details-heading h2,
+.wedding-itinerary .details-heading .eyebrow { color: var(--itinerary-ink); }
+.wedding-itinerary .details-heading h2 em { color: var(--itinerary-accent); }
+
+.venue-pair {
+  width: min(100%, 960px);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(16px, 2vw, 26px);
+  text-align: left;
+}
+
+@media (min-width: 800px) {
+  .venue-pair { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); }
+}
+
+.venue-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(24px, 3.3vw, 44px);
+  background: #fff9ec;
+  color: #39271e;
+  border: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+  border-radius: 18px 42px 18px 18px;
+  box-shadow: 0 12px 28px -16px #401a11aa;
+}
+.venue-card::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 13px 37px 13px 13px;
+  pointer-events: none;
+}
+
+.venue-card--reception {
+  color: #42291f;
+  background: #f1cfaa;
+}
+
+[data-theme=dark] .venue-card--ceremony { background: #392923; color: #fff1dd; }
+[data-theme=dark] .venue-card--reception { background: #e8c8ac; color: #40291f; }
+
+.venue-card-header {
+  width: 100%;
+  padding-inline-start: .85rem;
+  border-inline-start: 2px solid color-mix(in srgb, currentColor 55%, transparent);
+}
+.venue-card-header p { margin: 0 0 .4rem; font: 700 .78rem/1.5 var(--sans); letter-spacing: .13em; text-transform: uppercase; }
+.venue-card-header span, .venue-address { font: .92rem/1.6 var(--sans); }
+.venue-card h3 { margin: 1.4rem 0 .5rem; font: 500 clamp(1.85rem, 3vw, 3rem)/1.12 var(--serif); letter-spacing: -.035em; text-wrap: balance; }
+.venue-address { margin: 0 0 1.5rem; }
+.venue-directions { align-self: flex-start; margin-top: auto; }
+.wedding-itinerary :is(.colour-note,.guest-note) {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--itinerary-line);
+  width: min(100%, 960px);
+}
+.wedding-itinerary .colour-swatches {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 33rem;
+  margin-inline: auto;
+}
+.wedding-itinerary .colour-swatch { flex-direction: column; font-size: .96rem; }
+.colour-swatch img { width: min(100%, 6rem); height: auto; border: 1px solid var(--itinerary-line); }
+@media (min-width: 540px) {
+  .wedding-itinerary .colour-swatches { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.wedding-itinerary :is(.colour-swatch,.colour-note > span,.guest-note p,.guest-note p span,.calendar-hint) { color: var(--itinerary-ink); }
+.wedding-itinerary .guest-note-mark { color: var(--itinerary-accent); }
+.wedding-itinerary .details-heading .eyebrow > span { background: currentColor; }

@@ -1,0 +1,238 @@
+/* Luxury editorial art direction for the Noro & Solomon invitation. */
+.site-header {
+  height: 82px;
+  margin-bottom: -82px;
+  background: var(--coffee-dark);
+  border-bottom: 1px solid #cbb3972e;
+  color: var(--cream);
+}
+.wordmark-caption { border-color: #cbb39766; color: #d4c2aa; }
+.site-header nav a, .site-footer a { color: #e5d8c7; }
+.site-header nav a:hover, .site-footer a:hover { color: #df8b68; }
+
+.invitation-screen {
+  min-height: max(820px, 100svh);
+  background:
+    radial-gradient(ellipse at 72% 48%, #50382c 0, #392820 29%, transparent 63%),
+    linear-gradient(118deg, var(--coffee-dark), var(--coffee-brown) 64%, #38271f);
+}
+.invitation-screen::before {
+  width: 44vw;
+  height: 44vw;
+  background: radial-gradient(circle, #cbb3971c 0 1px, transparent 1.5px);
+  background-size: 12px 12px;
+  border-radius: 0;
+  opacity: .45;
+  right: 4%;
+  top: 18%;
+  mask-image: radial-gradient(ellipse, #000 0%, transparent 69%);
+}
+.invitation-screen::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 17px;
+  border: 1px solid #cbb39746;
+  pointer-events: none;
+}
+.invitation-copy { max-width: 520px; }
+.invitation-copy .eyebrow { color: #c3c7a7; }
+.invitation-copy .eyebrow > span { background: var(--burnt-orange); }
+.invitation-copy h1 {
+  margin-top: 36px;
+  color: var(--cream);
+  font-size: clamp(70px, 8vw, 116px);
+  line-height: .9;
+  letter-spacing: -.065em;
+}
+.invitation-copy h1 em { color: #df8059; }
+.invitation-intro { max-width: 330px; color: #d5c5b2; font: 13px/1.9 var(--sans); }
+.family-names { color: #e5d8c7; font-size: 12px; }
+.family-names > span { color: #b6bea0; }
+.family-names i { color: #d07853; }
+.invitation-detail { color: #cbb397; font-size: 11px; }
+.invitation-date { color: #f1e7d8; font-size: 9px; letter-spacing: .13em; }
+.invitation-date i { background: var(--burnt-orange); }
+.open-invitation-button, .calendar-button {
+  min-height: 51px;
+  border-color: var(--burnt-orange);
+  background: var(--burnt-orange);
+  color: #fff8ed;
+  padding-inline: 22px;
+  letter-spacing: .14em;
+}
+.open-invitation-button:hover, .calendar-button:hover { border-color: var(--tan); background: transparent; color: var(--cream); }
+.calendar-button:hover { color: var(--coffee-brown); }
+.open-invitation-button span, .calendar-button span { color: #f5d5c3; }
+.skip-link { color: #d9cbb9; text-decoration-color: #9c806b; }
+.skip-link:hover { color: #df8b68; }
+.section-index { color: #d9cbb9; }
+.section-index i { background: var(--burnt-orange); }
+
+.envelope-scene { filter: drop-shadow(0 20px 36px #120b08a8); }
+.envelope-shadow { background: #10090787; filter: blur(22px); }
+.envelope-card {
+  background:
+    linear-gradient(135deg, #fffaf0, #efe3d2),
+    var(--cream);
+  border-color: #cfb899;
+  box-shadow: 0 14px 32px #1d100b35;
+}
+.envelope-card::before { content: ''; position: absolute; inset: 11px; border: 1px solid #b99d7b8c; pointer-events: none; }
+.card-overline { color: var(--sage-green); letter-spacing: .24em; }
+.card-names { font-size: clamp(31px, 3.2vw, 45px); }
+.card-names i { color: var(--burnt-orange); }
+.card-date { color: #745c4a; }
+.card-flourish { color: var(--burnt-orange); }
+.envelope-body { background: #c5aa8c; }
+.envelope-left-fold { background: #ddc9ae; }
+.envelope-right-fold { background: #cfb596; }
+.envelope-bottom-fold { background: #b99d7d; }
+.envelope-flap { background: #e6d5bd; }
+.envelope-seal {
+  width: 52px;
+  height: 52px;
+  z-index: 6;
+  top: 54%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  white-space: nowrap;
+  border: 1px solid #f2d5bd;
+  background: var(--burnt-orange);
+  box-shadow: 0 3px 10px #25140e70, inset 0 0 0 4px #a3442c, inset 0 0 0 5px #d98764;
+  transition: opacity .28s ease, transform .34s ease;
+}
+.envelope-scene.is-open .envelope-seal { opacity: 0; transform: translate(-50%, -50%) scale(.72); }
+.envelope-botanical { color: #a6ad89; opacity: .82; }
+.envelope-note { color: #e2d1bd; }
+
+.welcome-section {
+  background:
+    radial-gradient(ellipse at 50% 30%, #fffaf1 0, transparent 67%),
+    var(--cream);
+}
+.welcome-heading h2, .story-heading h2, .details-heading h2 { font-size: clamp(48px, 6.2vw, 82px); }
+.welcome-heading h2 em, .story-heading h2 em, .details-heading h2 em { color: var(--burnt-orange); }
+.welcome-couple-names { color: var(--coffee-brown); font-size: 15px; letter-spacing: .035em; }
+.welcome-couple-names span { color: var(--burnt-orange); }
+.welcome-portrait-placeholder, .welcome-portrait {
+  width: min(100%, 430px);
+  height: 190px;
+  border: 1px solid #b99c7b;
+  outline: 1px solid #b99c7b;
+  outline-offset: 6px;
+  background:
+    linear-gradient(135deg, #e9ddca 0 25%, transparent 25% 75%, #e9ddca 75%),
+    linear-gradient(45deg, #efe4d3, #d8c2a5);
+}
+.welcome-portrait-placeholder span { font-size: 47px; color: var(--coffee-brown); }
+.welcome-portrait-placeholder small { color: #755f4b; }
+.countdown-panel { border-color: #cbb397; }
+.countdown-label { color: var(--sage-green); }
+.countdown-value { color: var(--coffee-brown); font-size: clamp(30px, 4.5vw, 49px); }
+.countdown-date { color: #725f50; }
+.countdown-date i { background: var(--burnt-orange); }
+.countdown-message { color: var(--coffee-brown); }
+.text-link { color: var(--coffee-brown); }
+.text-link span { color: var(--burnt-orange); }
+.welcome-botanical { color: var(--sage-green); opacity: .34; }
+
+.story-section {
+  background:
+    radial-gradient(ellipse at 10% 0%, #899075 0, transparent 52%),
+    var(--sage-green);
+  color: var(--cream);
+  text-align: left;
+}
+.story-heading { width: min(100%, 760px); margin: 0 auto; text-align: left; }
+.story-heading .eyebrow { justify-content: flex-start; color: #e5e1d2; }
+.story-heading .eyebrow > span { background: var(--burnt-orange); }
+.story-heading h2 { color: var(--cream); }
+.story-heading h2 em { color: #e1a080; }
+.story-heading > p:last-child { color: #ebe3d3; }
+.story-placeholder {
+  width: min(100%, 980px);
+  min-height: 300px;
+  margin: 48px auto 0;
+  background: #59614b55;
+  border: 1px solid #d1bd9c;
+}
+.story-placeholder::before, .story-placeholder::after { border-color: #d1bd9c8a; }
+.story-placeholder-mark { color: var(--cream); }
+.story-placeholder-mark span { color: #e1a080; }
+.story-placeholder-line { background: var(--burnt-orange); }
+.story-placeholder p { color: var(--cream); font-size: 25px; }
+.story-placeholder-caption { color: #e5ddcf; }
+.memory-grid { width: min(100%, 1060px); gap: 44px; }
+.memory-card:nth-child(even) { transform: translateY(56px); }
+.memory-photo-button { background: #d1bd9c; border: 8px solid #f3eadb; box-shadow: 0 18px 36px #1d241936; }
+.memory-photo-button { overflow: hidden; transition: transform .35s ease, box-shadow .35s ease; }
+.memory-photo-button img { transition: transform .55s cubic-bezier(.2,.7,.2,1); }
+.memory-photo-button:hover { transform: translateY(-4px); box-shadow: 0 24px 44px #1d241949; }
+.memory-photo-button:hover img { transform: scale(1.025); }
+.memory-caption { color: var(--cream); }
+.memory-caption time { color: #e8aa8a; }
+.memory-caption h3 { color: var(--cream); font-size: 27px; }
+.memory-caption p { color: #ebe3d3; }
+.memory-photo-fallback { background: #e9dece; color: var(--coffee-brown); }
+
+.details-section { background: var(--cream); }
+.details-heading .eyebrow { color: var(--sage-green); }
+.details-heading .eyebrow > span { background: var(--burnt-orange); }
+.details-heading h2 em { color: var(--burnt-orange); }
+.event-grid { gap: 22px; }
+.event-card { min-height: 440px; padding: 39px clamp(26px, 4vw, 52px) 32px; border-color: #cdb99f; }
+.event-card { transition: transform .3s ease, box-shadow .3s ease; }
+.event-card:hover { transform: translateY(-4px); box-shadow: 0 18px 32px #30221c18; }
+.ceremony-card { border-color: var(--coffee-brown); background: var(--coffee-brown); color: var(--cream); }
+.ceremony-card .event-number, .ceremony-card .event-time, .ceremony-card .event-address { color: #dfd0bd; }
+.ceremony-card .event-symbol, .ceremony-card .event-rule { color: #df8b68; background-color: #df8b68; }
+.ceremony-card h3, .ceremony-card .event-venue { color: var(--cream); }
+.ceremony-card .map-link { color: #d8c6ad; }
+.ceremony-card .map-link span { color: #df8b68; }
+.reception-card { background: #e9dece; }
+.event-number { color: var(--sage-green); }
+.event-symbol { color: var(--burnt-orange); }
+.event-card h3 { font-size: 36px; }
+.event-rule { background: var(--burnt-orange); }
+.map-link { color: var(--sage-green); }
+.map-link:hover { color: var(--burnt-orange); }
+.colour-note { border: 0; background: #e9dece; padding: 20px 24px; }
+.colour-note > span { color: #725f50; }
+.colour-swatches { margin: 17px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px 23px; list-style: none; }
+.colour-swatch { display: inline-flex; align-items: center; gap: 8px; color: var(--coffee-brown); font: 11px var(--serif); }
+.colour-swatch > span:first-child { width: 18px; height: 18px; border: 1px solid #30221c3d; border-radius: 50%; background: var(--swatch); }
+.colour-swatch--burnt-orange { --swatch: var(--burnt-orange); }
+.colour-swatch--sage-green { --swatch: var(--sage-green); }
+.colour-swatch--coffee-brown { --swatch: var(--coffee-brown); }
+.colour-swatch--tan { --swatch: var(--tan); }
+.colour-swatch--cream { --swatch: var(--cream); }
+.guest-note { border: 1px solid #ceb99d; background: #f0e5d5; }
+.guest-note-mark { color: var(--burnt-orange); }
+.calendar-button { margin-top: 29px; }
+.calendar-hint { color: #756253; }
+
+.note-section {
+  background:
+    radial-gradient(ellipse at 50% 120%, #4a382d 0, transparent 62%),
+    var(--coffee-dark);
+}
+.note-section > .eyebrow { color: #c4c8a9; }
+.note-section > .eyebrow span { background: var(--burnt-orange); }
+.note-section h2 { color: var(--cream); font-size: clamp(47px, 6vw, 72px); }
+.note-section h2 em { color: #df8b68; }
+.note-monogram { color: var(--cream); }
+.note-monogram span { color: #df8b68; }
+.note-signature { color: #dbcab5; }
+.note-signature strong { color: var(--cream); }
+.note-placeholder, .note-message { color: #dbcab5; }
+.note-botanical { color: var(--sage-green); opacity: .7; }
+.site-footer { background: #1c130f; color: #d7c5b0; border-top: 1px solid #cbb3972e; }
+.site-footer a { color: #e5d8c7; }
+
+.photo-viewer-backdrop { background: #1b120ee8; }
+.photo-viewer { border: 1px solid #cbb397; background: var(--cream); }
+.photo-viewer-close { border-color: var(--tan); background: var(--cream); }
+.photo-viewer figcaption h2 { color: var(--coffee-brown); }

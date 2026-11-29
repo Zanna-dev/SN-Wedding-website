@@ -1,0 +1,72 @@
+/* Emerald silk, warm paper and brushed gold. */
+:root {
+  --forest: #102e25;
+  --night: #091410;
+  --foil: #e6c992;
+  --parchment: #f5f0e4;
+  --engraving: #8d733e;
+  --hairline: rgb(208 177 118 / 45%);
+  --sheet: var(--parchment);
+  --type: var(--forest);
+}
+[data-theme=dark] {
+  --forest: #0a231c;
+  --night: #050e0a;
+  --sheet: var(--night);
+  --type: var(--parchment);
+}
+.portrait-cover, .welcome-section { background-color: var(--night); color: var(--parchment); }
+.portrait-cover::after {
+  background: linear-gradient(0deg, #071710fa, #071710ca 16%, #07171038 42%, transparent 65%);
+}
+.welcome-section::after {
+  background: radial-gradient(ellipse at center, #07130de0 0%, #07130d99 49%, #04100a66 100%);
+}
+.cover-inscription h1, .hero-type h1 {
+  color: var(--foil);
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -.055em;
+}
+.hero-type h1 i, .cover-inscription .kicker, .hero-type .kicker { color: var(--foil); }
+.cover-inscription::before, .note-section .eyebrow::before {
+  content: ''; display: block; width: 3rem; height: 1px;
+  background: var(--foil); margin: 0 auto .9rem;
+}
+.site-header {
+  background: var(--forest); color: var(--parchment); border-color: var(--hairline);
+}
+@supports (backdrop-filter: blur(12px)) {
+  .site-header { background: color-mix(in srgb, var(--forest) 92%, transparent); }
+}
+.site-header .wordmark, .site-header nav a[aria-current] { color: var(--foil); }
+.chapters {
+  --story-ivory: var(--parchment);
+  --line: #cabfa4;
+  background: var(--story-ivory); color: #1a3027;
+}
+[data-theme=dark] .chapters { --story-ivory: #dadbca; }
+.chapters :is(h2 i, h3 i, .story-voices, .story-signature) { color: #315545; }
+.chapters > header, .albums > header { border-top: 1px solid var(--engraving); padding-top: 1rem; }
+.chapters .meeting { background: linear-gradient(115deg,#d5c18f30,transparent); }
+.chapters .proposal { background: linear-gradient(115deg,#b9aa8625,transparent); }
+.chapters .spread { background: linear-gradient(115deg,#869d882c,transparent); }
+.meeting-letter { border-inline-start-color: var(--engraving); }
+.albums { background: var(--night); color: var(--parchment); }
+.albums header h2 i, .album-entry h3 { color: var(--foil); }
+.album-entry .album-composition { outline: 1px solid var(--hairline); outline-offset: -1px; }
+.album-entry h3 { padding-block: .6rem; border-bottom: 1px solid var(--hairline); }
+.wedding-itinerary {
+  background: linear-gradient(115deg,var(--forest),var(--night));
+  color: var(--parchment); --line: var(--hairline);
+}
+.wedding-itinerary h2 em, .venue-card-header p { color: var(--foil); }
+.venue-card--ceremony, .venue-card--reception { background: #ffffff06; color: var(--parchment); }
+.venue-photo { border-color: var(--foil); border-radius: 2px; }
+.note-section { background: var(--forest); color: var(--parchment); border-top: 1px solid var(--hairline); }
+.note-section h2 em, .note-section .note-monogram { color: var(--foil); }
+.site-footer { background: var(--night); color: var(--parchment); border-top: 1px solid var(--hairline); }
+@media (min-width: 800px) {
+  .cover-inscription h1 { font-size: clamp(4rem, 7vw, 7rem); }
+  .albums .album-rail { column-gap: clamp(24px, 3vw, 54px); }
+}

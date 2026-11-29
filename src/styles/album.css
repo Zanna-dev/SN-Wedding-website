@@ -1,0 +1,154 @@
+/* The opened invitation shares the proportions and margins of a printed album. */
+main:not(.arrival) {
+  --sheet: #f3eadb;
+  --type: #37291f;
+  --rule: #baa68c;
+  --album: #374536;
+  --album-ink: #fcf3df;
+  --invitation-itinerary-edge: #d5a380;
+  --itinerary-album-edge: #68513c;
+  --album-note-edge: #37382b;
+  --footer-ink-surface: #1c130f;
+}
+[data-theme=dark] main:not(.arrival) {
+  --sheet: #352c25;
+  --type: #f6eada;
+  --rule: #8c7965;
+  --album: #243629;
+  --album-ink: #f8ead4;
+  --invitation-itinerary-edge: #663d2e;
+  --itinerary-album-edge: #483c2d;
+  --album-note-edge: #2b3025;
+}
+
+/* Neighboring sections share an edge color within their existing page margins. */
+.welcome-section { --exit-color: var(--invitation-itinerary-edge); }
+.wedding-itinerary {
+  --entry-color: var(--invitation-itinerary-edge);
+  --exit-color: var(--itinerary-album-edge);
+}
+.album {
+  --entry-color: var(--itinerary-album-edge);
+  --exit-color: var(--album-note-edge);
+}
+.note-section {
+  --entry-color: var(--album-note-edge);
+  --exit-color: var(--footer-ink-surface);
+}
+:is(.welcome-section, .wedding-itinerary, .album, .note-section) {
+  position: relative;
+  isolation: isolate;
+}
+:is(.welcome-section, .wedding-itinerary, .album, .note-section)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(to bottom, var(--entry-color, transparent), transparent) top,
+    linear-gradient(to top, var(--exit-color), transparent) bottom;
+  background-repeat: no-repeat;
+  background-size: 100% clamp(42px, 7vw, 94px);
+}
+.note-section + .site-footer { background: var(--footer-ink-surface); border-top: 0; }
+.site-header .wordmark-caption { font-size: .7rem; }
+.site-header nav a { font-size: .83rem; padding-block: 12px; }
+.welcome-section .opening-portrait {
+  position: relative;
+  max-width: 100%;
+  padding: 8px 8px 18px;
+  background: #fff5e3;
+  transform: rotate(-2deg);
+  box-shadow: 0 18px 36px #39271933, 9px 8px 0 #c5ab88;
+}
+.welcome-section {
+  --terracotta-ink: #894129;
+  --sage-ink: #495c42;
+  grid-template-columns: minmax(0, 1fr);
+}
+[data-theme=dark] .welcome-section {
+  --terracotta-ink: #f2ad87;
+  --sage-ink: #c1d1ae;
+}
+.welcome-section .welcome-heading { width: min(100%, 34rem); min-width: 0; text-align: center; }
+.welcome-section .welcome-heading .eyebrow { justify-content: center; font-size: .76rem; color: var(--sage-ink); }
+.welcome-section .welcome-heading h1 {
+  margin-block: .28em .22em;
+  color: var(--terracotta-ink);
+  font: italic 600 clamp(2.25rem, 5.1vw, 4.75rem)/1.08 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.invitation-hosts {
+  margin-block-start: 1.5rem;
+  padding: clamp(1rem, 3vw, 2rem) clamp(.75rem, 2vw, 1.5rem);
+  border-block: 1px solid var(--rule);
+  background: linear-gradient(115deg, color-mix(in srgb, var(--terracotta-ink) 12%, transparent), transparent 45%, color-mix(in srgb, var(--sage-ink) 16%, transparent));
+  background-size: 180% 100%;
+  transition: background-position .45s ease;
+  color: var(--type);
+  text-align: center;
+}
+.hosts-caption { margin: 0; color: var(--sage-ink); font: 600 .72rem/1.5 var(--sans); letter-spacing: .18em; text-transform: uppercase; }
+.invitation-hosts ul { list-style: none; padding: 0; margin: .8rem 0; }
+.invitation-hosts li { font: 400 clamp(1.1rem, 2vw, 1.55rem)/1.35 var(--serif); text-wrap: balance; }
+.hosts-divider { display: flex; align-items: center; justify-content: center; gap: .65rem; margin: .35rem 0; color: var(--terracotta-ink); font: italic 1.25rem/1.4 var(--serif); }
+.hosts-divider::before, .hosts-divider::after { content: ""; width: 2rem; height: 1px; background: var(--rule); }
+.hosts-message { max-width: 36ch; margin: 1rem auto 0; font: italic 1rem/1.5 var(--serif); text-wrap: balance; }
+.invitation-hosts:active, .welcome-section:has(.hero-actions a:focus-visible) .invitation-hosts { background-position: 100% 0; }
+@media (hover: hover) {
+  .invitation-hosts:hover { background-position: 100% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .invitation-hosts { transition: none; }
+}
+.welcome-section .hero-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px; }
+.details-action { background: #763b29; color: #fff4df; text-decoration: none; padding: .85rem 1.2rem; border-radius: 2px; }
+.album { padding: clamp(48px,8vw,116px) clamp(20px,8vw,130px); background: linear-gradient(125deg,var(--album),#52604c); color: var(--album-ink); display: grid; align-items: center; gap: clamp(24px,5vw,80px); }
+.album-label { font: 600 .75rem var(--sans); letter-spacing: .16em; text-transform: uppercase; }
+.album-story { max-width: 56ch; margin: 1.5rem 0 0; font: 400 clamp(1.05rem, 1.4vw, 1.25rem)/1.6 var(--serif); }
+.album h2, .details-heading h2 { font: 400 clamp(3rem,7vw,7rem)/1 var(--serif); letter-spacing: -.055em; margin: .2em 0 .45em; }
+.album-choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.album-choices button { cursor: pointer; color: inherit; background: transparent; border: 1px solid #e4d9c480; padding: 10px 13px; min-height: 44px; }
+.album-choices button[aria-pressed=true] { background: var(--album-ink); color: var(--album); }
+.note-section { min-height: 300px; }
+.note-section h2 { margin-block: 10px; }
+.note-section .note-placeholder { font: 1.1rem/1.6 var(--serif); }
+.site-footer nav a { display:inline-block; padding:10px 4px; font-size:.75rem; }
+@keyframes album-enter { from { opacity:.3; transform:translateY(7px); } to { opacity:1; transform:none; } }
+@media(min-width:800px) {
+  .welcome-section { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .welcome-section .hero-actions { grid-column: 2; }
+  .album { grid-template-columns: minmax(230px,.8fr) minmax(0,1.3fr); }
+  .album-choices { flex-direction: column; align-items: flex-start; }
+  .album-choices button { width: min(100%,300px); text-align:left; }
+
+}
+@media(max-width:600px) {
+  .site-header { padding-inline:12px; }
+  .site-header .wordmark-caption { display:none; }
+  .site-header nav { gap:8px; }
+  .site-header nav a { font-size:.72rem; }
+  .site-footer { flex-wrap:wrap; }
+}
+
+.site-header nav a[aria-current="location"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .4em;
+}
+.site-header nav a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 600px) {
+  .site-header nav { gap: clamp(6px, 2vw, 12px); }
+  .site-header nav a { font-size: .8rem; white-space: nowrap; }
+  .site-header .theme-switch { min-width: 44px; min-height: 44px; }
+}
+@media (max-width: 380px) {
+  .site-header { padding-inline: 8px; }
+  .album-choices { flex-direction: column; }
+}
+
+.itinerary-stop { flex-basis: 100%; text-align: center; color: var(--type); }
+.itinerary-stop p { margin: 0; font-weight: 600; color: var(--sage-ink); }
+.itinerary-stop h2 { margin: .35em 0; font: 500 clamp(1.6rem, 3vw, 2.4rem)/1.15 var(--serif); }

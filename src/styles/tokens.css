@@ -1,0 +1,43 @@
+:root {
+  --tangerine: #ed680e;
+  --brick: #7f1b17;
+  --amber: #fcb04f;
+  --olive: #56553b;
+  --cream: #f5eecd;
+  --charcoal: #362c2c;
+  --coffee-brown: var(--charcoal);
+  --coffee-dark: var(--charcoal);
+  --tan: var(--amber);
+  --sage-green: var(--olive);
+  --burnt-orange: var(--tangerine);
+  --paper: var(--cream);
+  --paper-deep: #e9dece;
+  --ink: var(--coffee-brown);
+  --ink-soft: #705d4f;
+  --sage: var(--sage-green);
+  --orange: var(--burnt-orange);
+  --gold: var(--tan);
+  --line: #d1c1ad;
+
+  --serif: 'Bodoni Moda', 'Bodoni MT', Didot, Georgia, serif;
+  --sans: 'Manrope', 'Avenir Next', Arial, sans-serif;
+  --space-section: clamp(5rem, 8vw, 7.25rem);
+  --motion-standard: 220ms ease;
+}
+
+:root {
+  --olive-ink: var(--olive);
+  --sand-paper: color-mix(in srgb, var(--amber) 15%, var(--cream));
+  --story-ink: var(--charcoal);
+  --sage-paper: color-mix(in srgb, var(--olive) 18%, var(--cream));
+  --sage-ink: var(--charcoal);
+  --heading-accent: var(--brick);
+}
+[data-theme=dark] {
+  --olive-ink: var(--cream);
+  --sand-paper: color-mix(in srgb, var(--olive) 22%, var(--charcoal));
+  --story-ink: var(--cream);
+  --sage-paper: color-mix(in srgb, var(--olive) 58%, var(--charcoal));
+  --sage-ink: var(--cream);
+  --heading-accent: var(--amber);
+}
