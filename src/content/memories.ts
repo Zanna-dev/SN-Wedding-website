@@ -25,6 +25,7 @@ const engagementPhotos: Memory[] = [
     caption: `Photograph ${number} of ${photos.length}`, displayOrder: number,
     image: {
       fallback: `/media/engagement/photo-${String(number).padStart(2, '0')}.jpg`,
+      webp: `/media/engagement/photo-${String(number).padStart(2, '0')}.webp`,
       width: landscape ? 1080 : 810, height: landscape ? 810 : 1080,
     },
   }
@@ -38,7 +39,7 @@ export const memories: Memory[] = [{
 
 As the surprise sank in, so did the promise we were making. Solomon and I were choosing to spend the rest of our lives together. That evening marked the beginning of a new chapter for us. We began making plans for our wedding and praying together about the marriage we wanted to build.`,
   cover: {
-    image: { fallback: '/media/engagement/proposal-cover-preview.jpg', width: 780, height: 1040 },
+    image: { fallback: '/media/engagement/proposal-cover-preview.jpg', webp: '/media/engagement/proposal-cover-preview.webp', width: 780, height: 1040 },
     alt: 'A glowing “Will you marry me?” sign beneath a red balloon arch, with candles and rose petals.',
   },
   image: engagementPhotos[4].image,

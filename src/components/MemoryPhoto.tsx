@@ -25,6 +25,7 @@ export function MemoryPhoto({ image, alt, loading = 'lazy', fullResolution = fal
         width={image.width}
         height={image.height}
         loading={loading}
+        decoding="async"
         fetchPriority={loading === 'eager' ? 'high' : 'auto'}
         onError={() => setFailed(true)}
       />

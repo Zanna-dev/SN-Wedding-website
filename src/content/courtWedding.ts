@@ -26,7 +26,11 @@ const photos: Memory[] = photographs.map(([fileNumber, width, alt], index) => {
     caption: `Photograph ${number} of ${photographs.length}`,
     alt,
     displayOrder: number,
-    image: { fallback: `/media/court-wedding/photo-${String(fileNumber).padStart(2, '0')}.jpg`, width, height: 1080 },
+    image: {
+      fallback: `/media/court-wedding/photo-${String(fileNumber).padStart(2, '0')}.jpg`,
+      webp: `/media/court-wedding/photo-${String(fileNumber).padStart(2, '0')}.webp`,
+      width, height: 1080,
+    },
   }
 })
 

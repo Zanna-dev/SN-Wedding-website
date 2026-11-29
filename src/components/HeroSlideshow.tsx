@@ -50,6 +50,7 @@ export function HeroSlideshow() {
             {(reduced ? portraits.slice(0, 1) : portraits).map(({file, width, alt}, index) => {
               const path = '/media/pre-wedding/' + file
               return <picture className="reel-photo" key={file}>
+                <source media="(max-width: 768px)" type="image/webp" srcSet={path + '-hero.webp'} />
                 <source media="(max-width: 640px)" srcSet={path + '-900.jpg ' + width + 'w, ' + path + '-2048.jpg ' + Math.round(width * 2048 / 900) + 'w'} sizes="92vw"/>
                 <img src={path + '-2048.jpg'} alt={copy ? '' : alt}
                   fetchPriority={!copy && index === 0 ? 'high' : 'auto'} />

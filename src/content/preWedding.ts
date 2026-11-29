@@ -31,6 +31,7 @@ const photos: Memory[] = portraits.map(([file, alt, width = 600], index) => ({
   alt,
   image: {
     fallback: `/media/pre-wedding/${file}-900.jpg`,
+    webp: `/media/pre-wedding/${file}-900.webp`,
     fullResolution: `/media/pre-wedding/${file}-2048.jpg`,
     width,
     height: 900,

@@ -179,9 +179,9 @@ footer.stationery-line { border-top:1px solid #70564044; border-bottom:0; }
   position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
 }
 .portrait-cover::before {
-  content: ''; z-index: -3; background: url('/media/pre-wedding/4761-900.jpg') center / cover;
-  filter: blur(44px) brightness(.55); clip-path: inset(0);
+  content: ''; z-index: -3; background: url('/media/pre-wedding/4761-backdrop.webp') center / cover;
 }
+.portrait-cover > picture { display: contents; }
 .cover-portrait { z-index: -2; object-fit: contain; }
 .portrait-cover::after {
   content: ''; z-index: -1;
