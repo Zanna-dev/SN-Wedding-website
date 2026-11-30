@@ -311,3 +311,5 @@ footer.stationery-line { border-top:1px solid #70564044; border-bottom:0; }
 .meeting-letter { border-inline-start-color: var(--tangerine); }
 .cover-inscription .kicker { color: var(--amber); }
 .note-section .note-monogram { color: var(--heading-accent); }
+.story-hint { margin: 0 0 .8rem; max-width: 36ch; font: 400 .94rem/1.5 var(--sans); }
+.note-message + .note-message { margin-top: 1em; }

@@ -37,4 +37,7 @@ export const weddingContent: WeddingContent = {
   },
   entryNote: 'Entry is strictly by invitation card.',
   entryNoteDetail: 'Please bring the invitation card you received in person.',
+  personalMessage: `The closer we get to 28 December, the more we look forward to seeing you. We know December is a busy time, and we’re grateful you’re making room in your plans to celebrate with us. Knowing you’re counting down with us makes the wait a little sweeter.
+
+We can’t wait to see your faces, laugh together, and celebrate with you. We thank God for bringing us this far and for giving us people like you to share this day with. See you in Jos!`,
 }

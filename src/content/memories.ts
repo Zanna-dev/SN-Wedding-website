@@ -35,9 +35,9 @@ export const memories: Memory[] = [{
   id: 'engagement',
   title: 'Our Engagement',
   caption: 'Engagement day film',
-  story: `Our engagement was a surprise to me, and it turned out to be one of the most beautiful evenings we could have asked for. Our family and friends were there to celebrate with us, and each of them found a way to show us love. Having them there made the moment even sweeter.
+  story: `Getting engaged made marriage feel real for us. After that evening with our family and friends, we began planning the wedding, talking about our hopes for married life, and praying together about the home we wanted to build.
 
-As the surprise sank in, so did the promise we were making. Solomon and I were choosing to spend the rest of our lives together. That evening marked the beginning of a new chapter for us. We began making plans for our wedding and praying together about the marriage we wanted to build.`,
+To everyone who was there the night we got engaged, thank you. Some of you helped make the evening happen, and some of you came to celebrate with us. We’re grateful for both.`,
   cover: {
     image: { fallback: '/media/engagement/proposal-cover-preview.jpg', webp: '/media/engagement/proposal-cover-preview.webp', width: 780, height: 1040 },
     alt: 'A glowing “Will you marry me?” sign beneath a red balloon arch, with candles and rose petals.',

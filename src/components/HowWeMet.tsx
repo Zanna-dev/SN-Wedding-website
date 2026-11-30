@@ -2,12 +2,13 @@ import { useState } from 'react'
 
 const accounts = {
   Noro: [
-    'I met Solomon on 7 January 2023. I’d gone out to see a friend, and one of Solomon’s friends was already there with us. When Solomon arrived to see him, I noticed him straight away. At the time, though, I thought little of it. Before we left, he made sure to ask for my number, and we kept talking after that. Somewhere along the way, I fell in love with him.',
-    'Looking back, I thank God for how far He has brought us. I went out that evening to see a friend and ended up meeting the man I would marry.',
+    "If you’d asked me what I was doing that evening, I’d have said, “I’m just going to meet a friend.” It was 7 January 2023. I was already there with my friend when Solomon came by to see his. That’s how we met.",
+    "Before we left, he asked for my number, and I gave it to him. I didn’t think much of it then. We just kept talking, and little by little, we got to know each other. Now, when people ask how we met, I smile because it really was that simple. I thank God for how far He’s brought us since then.",
   ],
   Solomon: [
-    'I met Noro on the evening of 7 January 2023. I’d gone out to meet my friends, and she was there with a friend of hers. The moment I walked in, I saw her and couldn’t take my eyes off her. So I walked over and started a conversation. Before we left, I asked for her number. Thank God she gave it to me!',
-    'We’ve been talking ever since. When I think back to that evening, I’m grateful I walked over to say hello. That one conversation was the start of a beautiful journey, and now we’re getting married.',
+    "How did I meet Noro? I remember the evening well. It was 7 January 2023, and a few of us had gone out to meet a friend. Noro was there with a friend of hers.",
+    "I liked her straight away, so I made sure to take the seat next to her. We got talking, and I knew I wanted to see her again. While we were still sitting together, I asked for her number. We kept in touch after that, and little by little, we got to know each other.",
+    "I’m glad I asked, and I thank God for how far He’s brought us.",
   ],
 }
 
@@ -17,7 +18,8 @@ export function HowWeMet() {
     <div>
       <time className="kicker" dateTime="2023-01-07">7 January 2023</time>
       <h3 id="meeting-title">How we <i>met.</i></h3>
-      <div className="story-voices" role="group" aria-label="Choose whose story to read">
+      <p className="story-hint" id="story-hint">Choose a name below to read our two sides of the story.</p>
+      <div aria-describedby="story-hint" className="story-voices" role="group" aria-label="Choose whose story to read">
         {(['Noro', 'Solomon'] as const).map(name =>
           <button key={name} type="button" aria-pressed={speaker === name} aria-controls="meeting-account" onClick={() => setSpeaker(name)}>{name}’s story</button>
         )}
