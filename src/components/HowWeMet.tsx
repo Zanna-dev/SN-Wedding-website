@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 const accounts = {
   Noro: [
-    "If you’d asked me what I was doing that evening, I’d have said, “I’m just going to meet a friend.” It was 7 January 2023. I was already there with my friend when Solomon came by to see his. That’s how we met.",
+    "If you’d asked me what I was doing that evening, I’d have said, “I’m just going to meet a friend.” It was 7 January 2023. I was already there with my friend when Solomon came by to see his friend. That’s how we met.",
     "Before we left, he asked for my number, and I gave it to him. I didn’t think much of it then. We just kept talking, and little by little, we got to know each other. Now, when people ask how we met, I smile because it really was that simple. I thank God for how far He’s brought us since then.",
   ],
   Solomon: [
